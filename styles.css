@@ -1,0 +1,48 @@
+h1{ 
+    text-align: center;
+}
+p::first-line{
+    font-weight: bold;
+}
+p::first-letter{
+    font-size: 3em;
+    font-family: "Old English Text MT",
+    "Goudy Old Style", serif;
+    float: left;
+    line-height: 0.5;
+    margin-right: 8px;
+    color: darkred;
+}
+.servicios{
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+/* Flecha antes del título */
+.servicios::before{
+    content: "---->";
+    color: blue;
+}
+/* Flecha después del título */
+.servicios::after{
+    content: "<----";
+    color: green;
+}
+/* Estilo del navegador*/
+nav {
+    background-color: lightcyan;
+    padding: 15px;
+    margin-bottom: 17px;
+    border-radius: 5px;
+    text-align: center;
+}
+nav a {
+    color: darkblue;
+    font-weight: 500;
+    padding: 8px 14px;
+    transition: 0.1s
+}
+nav a:hover {
+    background-color: darkcyan;
+    color:black
+}

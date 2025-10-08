@@ -1,0 +1,31 @@
+/* Cambia el color de solo los párrafos que están dentro del div */
+div p {
+    color:red;
+}
+/* Cambia el color del párrafo que está inmediatamente después del h2 */
+h2 + p {
+    color: green;
+    font-weight: bold;
+}
+/* Cambia el color de todos los párrafos que siguen a un h2 */
+h2 ~ p {
+    color: magenta
+}
+/* Estilo del navegador*/
+nav {
+    background-color: lightcyan;
+    padding: 15px;
+    margin-bottom: 17px;
+    border-radius: 5px;
+    text-align: center;
+}
+nav a {
+    color: darkblue;
+    font-weight: 500;
+    padding: 8px 14px;
+    transition: 0.1s
+}
+nav a:hover {
+    background-color: darkcyan;
+    color:black
+}

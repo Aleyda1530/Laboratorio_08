@@ -1,0 +1,40 @@
+/*Crear las reglas css para que se cumplan:
+/*• Alterna los colores de las filas pares con impares, usar gris*/
+ol.tareas li:nth-child(odd){
+    background-color: grey;
+}
+/*• Agrega los caracteres ==> al inicio de cada tarea*/
+ol.tareas li::before {
+  content: " ==> ";
+  font-weight: bold;
+}
+/*• Al pasar el mouse, cambia el puntero del mouse y el fondo de cada tarea a gris claro*/
+ol.tareas li:hover {
+    background-color: lightgray;
+    cursor: pointer
+}
+/*• Cuando una tarea esté marcada como “hecha” muestra los caracteres \/ al final*/
+ol.tareas li.done::after{
+    content:"\/";
+    font-weight: bold;
+    color:green;
+}
+/**/
+/* Estilo del navegador*/
+nav {
+    background-color: lightcyan;
+    padding: 15px;
+    margin-bottom: 17px;
+    border-radius: 5px;
+    text-align: center;
+}
+nav a {
+    color: darkblue;
+    font-weight: 500;
+    padding: 8px 14px;
+    transition: 0.1s
+}
+nav a:hover {
+    background-color: darkcyan;
+    color:black
+}

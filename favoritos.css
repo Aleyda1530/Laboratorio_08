@@ -1,0 +1,48 @@
+/*
+- Cambia el color de los enlaces no visitados a verde
+• Para cada uno de los anteriores, también cambiar el color de fondo a uno de su elección*/
+a:link {
+    color: green;
+    background-color: rgb(199, 241, 174);
+    padding: 8px 15px;
+    border-radius: 3px;
+}
+/*• Los enlaces visitados deben ser morados*/
+a:visited{
+    color:purple;
+    background-color: rgb(234, 186, 248);
+}
+/*• Cuando el mouse pase sobre un enlace debe ponerse rojo*/
+a:hover{
+    color:red;
+    background-color: lightpink;
+}
+/*• Cuando el enlace esté siendo presionado, debe ponerse naranja*/
+a:active{
+    color: orange;
+    background-color: peachpuff;
+}
+/* Para separar un poco los enlaces */
+a {
+  display: inline-block;  
+  padding: 10px 14px;     
+  border-radius: 6px;
+}
+/* Estilo del navegador*/
+nav {
+    background-color: lightcyan;
+    padding: 15px;
+    margin-bottom: 17px;
+    border-radius: 5px;
+    text-align: center;
+}
+nav a {
+    color: darkblue;
+    font-weight: 500;
+    padding: 8px 14px;
+    transition: 0.1s
+}
+nav a:hover {
+    background-color: darkcyan;
+    color:black
+}
